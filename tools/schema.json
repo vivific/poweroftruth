@@ -1,0 +1,55 @@
+{
+  "users/login": {
+    "server_time": "int",
+    "user": "dict",
+    "quest_current": "dict",
+    "battling_mst_tower_id": "int",
+    "battling_mst_hard_tower_id": "int",
+    "battling_mst_knockout_tower_id": "int",
+    "inquiry_parameter": "dict"
+  },
+  "transfers/setup_info": {
+    "equip_collections": "list",
+    "chara_voice": "list",
+    "auto_limit_break_flag": "bool",
+    "recollection_tutorial_flag": "bool"
+  },
+  "users/rays_data_order1": {
+    "chapters_list": "dict",
+    "chara_custom_scenario_part_ickx": "list",
+    "chara_customs_chara_list": "dict",
+    "chara_customs_item_list": "dict",
+    "recollection_episodes_list": "list",
+    "recollection_episodes_play": "list",
+    "recollection_series_series_list": "dict",
+    "scenario_logs_chapters": "list",
+    "scenario_logs_episodes": "list",
+    "scenario_logs_rays2_episodes": "dict",
+    "scenario_logs_rays2_scenario_play": "list",
+    "scenario_logs_sub_episodes": "dict",
+    "scenario_logs_sub_scenario_play": "list",
+    "scenario_logs_top": "dict",
+    "scenario_logs_scenario_play": "list"
+  },
+  "users/rays_data_order2": {
+    "battle_chara_stamps_stamp_list": "dict",
+    "bgms_list": "dict",
+    "bridges_index": "dict",
+    "charas_list": "dict",
+    "galleries_illustration_list": "dict",
+    "magical_mirrors_list": "dict",
+    "fairys_dresses_list": "dict",
+    "home_illustrations_list": "dict",
+    "parties_list": "dict",
+    "profiles_info": "dict",
+    "rooms_top": "dict",
+    "rooms_interior_list": "dict",
+    "rooms_poster_list": "dict",
+    "rooms_trophy_list": "dict",
+    "users_status": "dict",
+    "weapons_list": "dict",
+    "weapons_mirrage_weapon_surface_list": "dict",
+    "recollection_series_chara_equip_list": "list",
+    "user_log_data": "dict"
+  }
+}
