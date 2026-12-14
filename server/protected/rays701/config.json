@@ -1,0 +1,7 @@
+{
+  "base": "https://toraysoffline.voeu.net",
+  "cdn_url": "https://rays-cdn.nexog.one",
+  "cdn_path": "https://rays-cdn.nexog.one/public/7000001/1-MDQ5NTY2MzhhODY4Njk1Njg1MzgxM2ZkMWZlYjQzN2I1YzRiYTUwNjQwMTZkYmQ4NzBmMjlhNTg3YmNmNGY3Nw/AssetBundlesFolder/AndroidHigh/md_custom_info",
+  "reviewed_public_fixtures": true,
+  "extra_routes": []
+}
